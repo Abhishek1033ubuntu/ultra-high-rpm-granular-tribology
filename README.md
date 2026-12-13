@@ -4,44 +4,61 @@
 
 ## Overview
 
-This repository presents a multi-regime computational physics simulation and sensitivity study for high-speed rolling-element bearing systems operating from **15,000 to 1,000,000 RPM** without conventional liquid grease or external oil-mist plumbing.
+This repository presents a multi-regime computational physics simulation and sensitivity study for rolling-element bearing systems operating across **15,000 to 1,000,000 RPM** without conventional liquid grease or external oil-mist plumbing.
 
-Rather than relying on a single bearing geometry and grease formulation across extreme speeds, the architecture partitions the operating speed spectrum into four regimes (**R1**, **R2**, **R3a**, **R3b**), pairs low-inertia/low-thermal-expansion structural materials with engineered solid granules (**NG-hBN-AgShell**), and evaluates **size-exclusion retention**, **granular fluidization ("breathing")**, **micro-to-nano transitional particle sizing**, **intermittent inter-particle friction**, **packing/seal air-gap volume slip-out**, and **directional thermal channelization**.
+To avoid relying on a single grease-lubricated bearing geometry up to extreme speeds, the operating envelope is divided into four speed regimes (**R1: 15k-60k RPM**, **R2: 60k-250k RPM**, **R3a: 250k-500k RPM**, **R3b: 500k-1,000k RPM**), paired with low-density/low-thermal-expansion structural components (**Si<sub>3</sub>N<sub>4</sub>** rolling elements, functionally graded **TiC** rings, and **polyimide** cages), and evaluated for **size-exclusion retention**, **granular fluidization ("breathing")**, **micro-to-nano transitional particle sizing (2.5 - 4.0 &mu;m)**, **intermittent inter-particle friction (&mu;<sub>pp</sub>)**, **packing/seal air-gap volume slip-out**, and **directional thermal channelization (k<sub>chan</sub>)**.
 
-## Key Engineering Takeaways (From Physics Simulation)
+## International Reference Case Studies & Related Works
 
-* **Why Grease Hits a Ceiling Above 60,000 RPM:** In baseline Monte Carlo checks across R1-R3b, conventional grease suffers from centrifugal lubricant escape and high-speed raceway starvation/channeling above 60,000 RPM.
-* **Regime Band-Splitting & Structural Stack:** Scaling pitch diameter (d<sub>m</sub>) down from **31.0 mm** (R1) to **18.0 mm** (R2), **9.5 mm** (R3a), and **5.5 mm** (R3b) alongside lightweight ceramic/FGM/polyimide elements bounds peripheral speed factor (n &middot; d<sub>m</sub>) and centrifugal ball load (F<sub>c</sub>).
-* **R1 Tailoring & Tolerance Control:** Customizing R1 granule sizing, fill fraction, and elastic restitution—then tightening particle and retention-gap coefficients of variation (CV)—eliminates low-speed agitation leakage and raises Monte Carlo pass yields above **98%** across regimes.
-* **Micro-to-Nano Transitional Sizing (2.5 - 4.0 &mu;m):** Because pure nano-scale particles can be difficult to synthesize uniformly and prone to clumping or gap escape, transitional micro-to-nano granules (such as **4.0 &mu;m** particles with a **1.15 &mu;m** retention gap, or **2.5 &mu;m** with a **0.75 &mu;m** gap) balance manufacturability, low inter-particle friction (&mu;<sub>pp</sub>), low air-gap volume slip-out, and conductive heat drainage.
-* **Thermodynamic Drainage & Scope Boundary:** Two-node thermal estimates incorporating friction heat, aerodynamic windage drag (&prop; d<sub>m</sub><sup>3.2</sup> &omega;<sup>1.85</sup>), and directional heat channelization (k<sub>chan</sub>) keep 95th-percentile contact temperatures well below regime thermal caps in simulation. All metrics reflect computational physics modeling and sensitivity sweeps rather than physical hardware test data.
+Real-world bearing and tribology literature establishes why grease-lubricated bearings face thermal and mechanical speed limits, why silicon nitride hybrid bearings aid high-speed operation, and how dry powders/granules and lamellar solid lubricants behave in sliding and bearing contacts:
 
-## Regime Summary (Coupled Physics Simulation Reference)
+* **High-Speed Bearing Speed Limits & Grease Lubrication Practice:** [SKF Speed Limitations](https://www.skf.com/sg/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process/operating-temperature-and-speed/speed-limitations) and [NSK Grease Lubrication Guide](https://www.nsk.com/tools-resources/abc-bearings/grease-lubrication/) document how grease fill, churning/heat generation, and thermal/mechanical speed limits constrain grease-lubricated bearings as speed rises, pushing extreme high-speed applications toward specialized lubrication, lower-inertia designs, or alternative bearing systems.
+* **Hybrid Ceramic (Si<sub>3</sub>N<sub>4</sub>) Bearing Tribology:** [STLE TLT Feature on Hybrid Bearings](https://www.stle.org/files/TLTArchives/2021/07_July/Feature.aspx) and [Patsnap Eureka Silicon Nitride Hybrid Bearing Overview](https://eureka.patsnap.com/materials/silicon-nitride-hybrid-bearing) highlight how low-density Si<sub>3</sub>N<sub>4</sub> rolling elements (~3.2 g/cm<sup>3</sup>) reduce centrifugal inertia and improve performance under thin-film or challenging lubrication conditions compared with all-steel bearings.
+* **Powder & Granular Flow Lubrication in Bearings:** [Powder and Granular Lubrication of Journal and Thrust Bearings (ResearchGate Review)](https://www.researchgate.net/profile/R_Pandey4/publication/288087238_POWDER_AND_GRANULAR_LUBRICATION_OF_JOURNAL_AND_THRUST_BEARINGS_A_REVIEW/links/567e360208ae19758387c471/POWDER-AND-GRANULAR-LUBRICATION-OF-JOURNAL-AND-THRUST-BEARINGS-A_REVIEW.pdf) and [Carnegie Mellon University Review of Dry Powder & Granular Lubrication (Wornyoh et al., Journal of Tribology)](https://www.cmu.edu/me/pftl/pdf/Wornyoh%20Powder%20Review_JoT2007.pdf) review experimental and continuum/kinetic models of powder and granular flows, showing how particle size, fill/agitation state, and inelastic/elastic collisions govern load support, shear, and flow regimes.
+* **Lamellar Solid Lubricants (h-BN, WS<sub>2</sub>, MoS<sub>2</sub>):** [Lower Friction Dry Lubricant Friction Coefficient Comparison](https://lowerfriction.com/blog/dry-lubricant-friction-coefficients/), [Powderful Solutions WS<sub>2</sub> vs. MoS<sub>2</sub> vs. h-BN Comparison](https://www.powderfulsolutions.com/post/ws2-vs-mos2-vs-hbn-solid-lubricant-comparison), and [h-BN in Sintered Bearing Tribology (ResearchGate)](https://www.researchgate.net/publication/282356828_Hexagonal_boron_nitride_as_a_component_of_the_iron_porous_bearing_friction_on_the_porous_sinters_up_to_150_C) illustrate the trade-offs among lamellar solid lubricants (shear friction, thermal stability, electrical insulation, and sensitivity to contact form and environment).
 
-| Regime | Speed Band (RPM) | Pitch Dia. d<sub>m</sub> (mm) | Ball Dia. (mm) | Max n &middot; d<sub>m</sub> (M mm&middot;rpm) | Temp Cap (&deg;C) |
+## Challenges Discovered in Simulation
+
+1. **Conventional Grease Breakdown Above 60,000 RPM:** Scaling a single grease-lubricated geometry up to 1,000,000 RPM leads to high starvation and leakage indices in elevated and ultra-high-speed bands due to centrifugal throw-off and high-speed raceway channeling.
+2. **Overlap Risk With Conventional High-Speed Oil / MQO Practice:** Switching to minimal-quantity oil (MQO) plus labyrinth retention resolves high-speed starvation in simulation, but closely parallels established high-speed spindle practice and requires external metering and scavenging hardware.
+3. **Pure-Nano Synthesis, Clumping & Seal Slip-Out:** Ultra-fine nano-particles are harder to manufacture uniformly, prone to cohesion/agglomeration, and more vulnerable to escaping through small seal/packing air gaps when fractured into fines at high RPM.
+4. **Low-Speed Agitation vs. High-Speed Leakage Trade-Off in R1 (15k-60k RPM):** A larger pitch diameter (d<sub>m</sub> = 31.0 mm) with lower speed agitation faces a trade-off between bed fluidization/jamming (if fill fraction is too high) and particle escape through retention gaps (if size-to-gap tolerances are loose).
+5. **Intermittent Inter-Particle Friction & Heat Channelization:** Rubbing and sporadic clustering among solid particles add internal friction heating and wear fines, making directional heat drainage from the contact zone to the outer ring and housing essential.
+
+## Step-by-Step Mitigation Progression
+
+* **Step 1 - Regime Partitioning & Geometry Scaling:** Split 15,000-1,000,000 RPM into four regimes (**R1: 15k-60k**, **R2: 60k-250k**, **R3a: 250k-500k**, **R3b: 500k-1M**) and scale down pitch diameter (d<sub>m</sub>: 31.0 mm &rarr; 18.0 mm &rarr; 9.5 mm &rarr; 5.5 mm) and ball diameter (5.5 mm &rarr; 3.2 mm &rarr; 1.8 mm &rarr; 1.1 mm) to bound speed factor (n &middot; d<sub>m</sub>) and centrifugal ball force (F<sub>c</sub>).
+* **Step 2 - Low-Inertia, Low-CTE Material Stack:** Pair Si<sub>3</sub>N<sub>4</sub> balls with functionally graded TiC rings and polyimide cages to reduce centrifugal inertia and thermal expansion mismatch.
+* **Step 3 - Shift to Solid Nano/Micro-Nano Granules With Size-Exclusion Retention:** Replace liquid/grease lubrication with a fluidized solid granule bed contained by size-exclusion packing/retention gaps (d<sub>p</sub> / g<sub>gap</sub> &gt; 1), avoiding liquid oil-bleed leakage and external oil-mist plumbing.
+* **Step 4 - R1 Customization & Fill-Fraction / Tolerance Control:** Tailor R1 granule sizing, keep fill fraction moderate (~18%-20%) to prevent low-speed jamming, and tighten particle and gap tolerances (e.g., ~10% CV) to cut gap-escape tail failures.
+* **Step 5 - Micro-to-Nano Transitional Sizing (2.5 - 4.0 &mu;m):** Evaluate transitional micro-to-nano particles (such as **4.0 &mu;m** with a **1.15 &mu;m** gap, or **2.5 &mu;m** with a **0.75 &mu;m** gap) to balance practical particle production, low air-gap volume slip-out (&le; 10% gate at P95), low inter-particle friction (&mu;<sub>pp</sub>), and conductive heat channelization (k<sub>chan</sub>).
+* **Step 6 - Coupled Reality-Check Physics Verification:** Test all four regimes using Monte Carlo simulations coupling ball orbital kinematics, centrifugal loads, particle breakage/fines, air-gap volume slip-out, two-node thermal estimation with windage drag, and radial clearance closure.
+
+## Regime Summary Table
+
+| Regime | RPM Span | Pitch Dia. d<sub>m</sub> (mm) | Ball Dia. (mm) | Max n &middot; d<sub>m</sub> (M mm&middot;rpm) | Temp Cap (&deg;C) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **R1_15k_60k** | 15,000 - 60,000 | 31.0 | 5.5 | 1.86 | 160.0 |
 | **R2_60k_250k** | 60,000 - 250,000 | 18.0 | 3.2 | 4.50 | 185.0 |
 | **R3a_250k_500k** | 250,000 - 500,000 | 9.5 | 1.8 | 4.75 | 210.0 |
 | **R3b_500k_1M** | 500,000 - 1,000,000 | 5.5 | 1.1 | 5.50 | 240.0 |
 
-## Repository Contents
+## Repository Files
 
-* `README.md` - Architecture summary, regime table, physics scope, and attribution.
-* `simulation_suite.py` - Self-contained NumPy/Pandas/Matplotlib Monte Carlo simulation script for Google Colab or local Python execution.
+* `README.md` - Case studies, challenges, mitigation steps, regime table, and scope.
+* `simulation_suite.py` - Python Monte Carlo simulation script for Google Colab or CLI runs.
 * `References.md` - Intellectual property and citation notice.
 * `LICENSE` - Apache-2.0 license.
 
-## Limitations & Future Work
+## Scope & Limitations
 
-* **No Physical Prototyping / Spin Testing:** Real-world tribocharging, long-duration wear debris accumulation, non-uniform thermal distortion, and precision micro-gap machining tolerances are not test-verified in this repository.
-* **Next Planned Extensions:** Time-stepped transient thermal/clearance closure, deeper sensitivity sweeps on inter-particle friction bursts, and eventual bench/tribometer validation when resources permit.
+All performance figures in this repository are **physics-based simulation results and sensitivity sweeps**, not physical spin-rig or tribometer hardware test measurements. Real-world deployment would still require physical prototyping and validation of micro-gap machining, particle classification, triboelectric/charging effects, multi-hour wear debris evolution, and housing heat-sink coupling.
 
-## Author & Collaboration Attribution
+## Author & Attribution
 
 * **Lead Author / Principal Investigator / Sole Inventor:** Abhishek Singh
 * **Copyright:** Copyright (c) 2026 Abhishek Singh
 * **Contact:** abhishek1033@gmail.com | abhishek.s@live.in
 * **ORCID:** https://orcid.org/0009-0004-6913-096X
 * **GitHub:** https://github.com/Abhishek1033ubuntu
-* **AI Collaboration Note:** Developed iteratively with computational modeling, code generation, and analytical review assistance from Google Gemini.
+* **AI Collaboration Note:** Developed iteratively with computational modeling, code structuring, and documentation assistance from Google Gemini.
