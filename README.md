@@ -50,6 +50,8 @@ Real-world bearing and tribology literature establishes why grease-lubricated be
 | **R3a_250k_500k** | 250,000 - 500,000 | 9.5 | 1.8 | 4.75 | 210.0 |
 | **R3b_500k_1M** | 500,000 - 1,000,000 | 5.5 | 1.1 | 5.50 | 240.0 |
 
+![Development Tutoring: Solid Granular Tribology Spectrum (15,000 - 1,000,000 RPM)](images/development_tutoring_regimes.png)
+
 ## Repository Files
 
 * `README.md` - Case studies, challenges, mitigation steps, regime table, and scope.
