@@ -1,5 +1,12 @@
 # Ultra-High-RPM Solid Nano/Micro-Nano Granular Tribology Simulation (15,000 - 1,000,000 RPM)
 
+![Status](https://img.shields.io/badge/Status-Physics--Simulated%20%26%20Sensitivity--Tested-blue)
+![Stage](https://img.shields.io/badge/Stage-Pre--Hardware%20%2F%20Pre--Publication-informational)
+![Speed Envelope](https://img.shields.io/badge/Speed-15k--1%2C000k%20RPM-teal)
+![Author](https://img.shields.io/badge/Author-Abhishek%20Singh-lightgrey)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](https://orcid.org/0009-0004-6913-096X)
+[![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717)](https://github.com/Abhishek1033ubuntu)  
+
 **Status:** Physics-Simulated & Sensitivity-Tested Proof-of-Concept (No Physical Hardware or Spin-Rig Test Verification)
 
 ## Overview
@@ -54,11 +61,11 @@ Real-world bearing and tribology literature establishes why grease-lubricated be
 
 All performance figures in this repository are **physics-based simulation results and sensitivity sweeps**, not physical spin-rig or tribometer hardware test measurements. Real-world deployment would still require physical prototyping and validation of micro-gap machining, particle classification, triboelectric/charging effects, multi-hour wear debris evolution, and housing heat-sink coupling.
 
-## Author & Attribution
+## Author, Contribution & Badges
 
 * **Lead Author / Principal Investigator / Sole Inventor:** Abhishek Singh
-* **Copyright:** Copyright (c) 2026 Abhishek Singh
+* **Copyright:** Copyright &copy; 2026 Abhishek Singh
 * **Contact:** abhishek1033@gmail.com | abhishek.s@live.in
-* **ORCID:** https://orcid.org/0009-0004-6913-096X
-* **GitHub:** https://github.com/Abhishek1033ubuntu
-* **AI Collaboration Note:** Developed iteratively with computational modeling, code structuring, and documentation assistance from Google Gemini.
+* **Identifiers:** [ORCID: 0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X) | [GitHub: Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)
+* **Methodology & Scope Badges:** `Physics-Simulated & Sensitivity-Tested` | `Pre-Hardware / Pre-Publication` | `15,000 - 1,000,000 RPM`
+* **AI Collaboration Contribution:** Developed iteratively with **Google Gemini**, which assisted in structuring the multi-regime simulation logic, writing and running Python/Colab Monte Carlo stress-test and sensitivity scripts, generating diagnostic plots, and drafting technical documentation under Abhishek Singh's direction and engineering decisions.
