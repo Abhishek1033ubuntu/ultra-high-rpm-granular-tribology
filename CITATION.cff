@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  If you use or reference this simulation work, please cite it using the
+  metadata below. Note that all results are derived from physics-based
+  computational simulations and sensitivity analyses, without physical
+  hardware or spin-rig test verification.
+title: >-
+  Ultra-High-RPM Solid Nano/Micro-Nano Granular Tribology Simulation
+  (15,000 - 1,000,000 RPM)
+type: software
+authors:
+  - family-names: Singh
+    given-names: Abhishek
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: abhishek1033@gmail.com
+repository-code: "https://github.com/Abhishek1033ubuntu/ultra-high-rpm-granular-tribology"
+url: "https://github.com/Abhishek1033ubuntu/ultra-high-rpm-granular-tribology"
+license: Apache-2.0
+version: 1.0.0-sim
+date-released: "2026-12-13"
+keywords:
+  - high-speed bearings
+  - granular lubrication
+  - size-exclusion retention
+  - micro-to-nano granules
+  - multi-physics simulation
+  - Monte Carlo sensitivity analysis
+abstract: >-
+  Multi-regime computational physics simulation and sensitivity study
+  evaluating solid nano/micro-nano granular lubrication with
+  size-exclusion retention across 15,000 to 1,000,000 RPM (regimes R1,
+  R2, R3a, and R3b). All outputs reflect simulation and sensitivity
+  modeling rather than physical hardware test verification.
