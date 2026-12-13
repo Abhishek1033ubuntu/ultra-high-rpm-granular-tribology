@@ -55,7 +55,9 @@ Real-world bearing and tribology literature establishes why grease-lubricated be
 ## Repository Files
 
 * `README.md` - Case studies, challenges, mitigation steps, regime table, and scope.
+* `development_tutoring_regimes.png` - Visual development diagram across R1-R3b regimes (15,000 - 1,000,000 RPM) and granular retention physics.
 * `simulation_suite.py` - Python Monte Carlo simulation script for Google Colab or CLI runs.
+* `CITATION.cff` - Citation metadata file for GitHub and Zenodo indexing.
 * `References.md` - Intellectual property and citation notice.
 * `LICENSE` - Apache-2.0 license.
 
