@@ -5,7 +5,7 @@
 ![Speed Envelope](https://img.shields.io/badge/Speed-15k--1%2C000k%20RPM-teal)
 ![Author](https://img.shields.io/badge/Author-Abhishek%20Singh-lightgrey)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](https://orcid.org/0009-0004-6913-096X)
-[![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717)](https://github.com/Abhishek1033ubuntu) 
+[![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717)](https://github.com/Abhishek1033ubuntu)  
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25150218-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25150218)  
 
 **Status:** Physics-Simulated & Sensitivity-Tested Proof-of-Concept (No Physical Hardware or Spin-Rig Test Verification)
