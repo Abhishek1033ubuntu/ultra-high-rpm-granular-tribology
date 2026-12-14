@@ -69,7 +69,7 @@ All performance figures in this repository are **physics-based simulation result
 ## Author, Contribution & Badges
 
 * **Lead Author / Principal Investigator / Sole Inventor:** Abhishek Singh
-* **Copyright:** Copyright &copy; 2026 Abhishek Singh
+* **Copyright:** Copyright &copy; 2026 Abhishek Singh | UIDAI: 9414 9122 9013  
 * **Contact:** abhishek1033@gmail.com | abhishek.s@live.in
 * **Identifiers:** [ORCID: 0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X) | [GitHub: Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)
 * **Methodology & Scope Badges:** `Physics-Simulated & Sensitivity-Tested` | `Pre-Hardware / Pre-Publication` | `15,000 - 1,000,000 RPM`
